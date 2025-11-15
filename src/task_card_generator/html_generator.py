@@ -83,6 +83,34 @@ def create_task_html(task):
             .ticket-container {{
                 background: white;
                 padding: 10px 5px;
+                position: relative;
+            }}
+
+            .corner-number {{
+                position: absolute;
+                font-size: 24px;
+                font-weight: bold;
+                color: #000;
+            }}
+
+            .corner-top-left {{
+                top: 5px;
+                left: 5px;
+            }}
+
+            .corner-top-right {{
+                top: 5px;
+                right: 5px;
+            }}
+
+            .corner-bottom-left {{
+                bottom: 5px;
+                left: 5px;
+            }}
+
+            .corner-bottom-right {{
+                bottom: 5px;
+                right: 5px;
             }}
             
             .header {{
@@ -161,6 +189,12 @@ def create_task_html(task):
     </head>
     <body>
         <div class="ticket-container">
+            <!-- Corner Numbers -->
+            <div class="corner-number corner-top-left">3</div>
+            <div class="corner-number corner-top-right">3</div>
+            <div class="corner-number corner-bottom-left">3</div>
+            <div class="corner-number corner-bottom-right">3</div>
+
             <!-- Lightning Bolts Only -->
             <div class="header">
                 <div class="priority-dots">{priority_dots}</div>
